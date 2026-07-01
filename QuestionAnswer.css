@@ -1,0 +1,74 @@
+.imp-que {
+    text-align: center;
+    margin: 15px;
+
+    h1 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-family: sans-serif;
+    }
+
+    .toggle-container {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 15px;
+
+        .toggle-que-box {
+            width: 50%;
+            padding: 15px;
+            color: white;
+            background: linear-gradient(105deg, rgb(89, 126, 170), rgb(235, 51, 170));   
+            border-radius: 15px;
+                align-items: center;
+                font-weight: bold;
+            text-align: left;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            
+            .que-header {
+                display: flex;
+                justify-content: space-between;
+                cursor: pointer;
+            }
+
+            .ans {
+                text-align: center;
+                padding-top: 15px;
+                font-weight: 500;
+                line-height: 1.5;
+            }
+        }
+    }
+}
+h1{
+    text-align: center;
+    background:rgb(213, 205, 255);
+    padding:2vh 0;
+}
+.toggle-que{
+    .container{
+    text-align: center;
+    margin: 15px;
+    button{
+        width: 50%;
+        padding: 10px;
+        font-weight: 600;
+        color: white;
+        background: linear-gradient(rgb(36, 36, 9),rgb(101, 109, 219));
+        border-radius: 15px;
+        .que{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+            font-size: large;
+        }
+    }
+    .ans{
+        padding:15px;
+        font-size:medium ;
+        
+    }
+
+    }
+
+}
